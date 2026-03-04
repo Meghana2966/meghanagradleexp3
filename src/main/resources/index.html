@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Colorful Registration Form</title>
+
+    <style>
+        body{
+            background: linear-gradient(to right, #ff9a9e, #fad0c4);
+            font-family: Arial;
+        }
+
+        form{
+            background-color: white;
+            width: 320px;
+            padding: 20px;
+            margin: 100px auto;
+            border-radius: 10px;
+            text-align: center;
+        }
+
+        input[type="text"],
+        input[type="email"],
+        input[type="password"]{
+            width: 90%;
+            padding: 8px;
+            margin: 8px 0;
+            border-radius: 5px;
+            border: 1px solid gray;
+        }
+
+        .gender{
+            margin: 10px 0;
+        }
+
+        button{
+            background-color: #ff6f61;
+            color: white;
+            padding: 10px;
+            width: 95%;
+            border: none;
+            border-radius: 5px;
+            font-size: 16px;
+        }
+
+        button:hover{
+            background-color: #ff3b2e;
+        }
+    </style>
+
+</head>
+
+<body>
+
+<form>
+    <h2>Registration Form</h2>
+
+    <input type="text" placeholder="Enter Name"><br>
+    <input type="email" placeholder="Enter Email"><br>
+    <input type="password" placeholder="Enter Password"><br>
+    <input type="password" placeholder="Confirm Password"><br>
+
+    <div class="gender">
+        <b>Gender:</b>
+        <input type="radio" name="gender"> Male
+        <input type="radio" name="gender"> Female
+    </div>
+
+    <button type="submit">Register</button>
+
+</form>
+
+</body>
+</html>
